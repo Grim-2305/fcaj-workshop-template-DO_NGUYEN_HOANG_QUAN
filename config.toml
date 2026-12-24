@@ -1,4 +1,4 @@
-baseURL = "https://grim-2305.github.io/fcaj-workshop-template-DO_NGUYEN_HOANG_QUAN"
+baseURL = "https://grim-2305.github.io/fcaj-workshop-template-DO_NGUYEN_HOANG_QUAN/"
 relativeURLs = false
 canonifyURLs = false
 defaultContentLanguage = "en"
@@ -16,7 +16,7 @@ home = [ "HTML", "RSS", "JSON"]
   # Git hub repo link
   editURL = ""
   description = ""
-  author = "hoangquan175050@gmail.com"
+  author = "hoangquan170505@gmail.com"
   showVisitedLinks = true
   disableBreadcrumb = false
   disableNextPrev = false
