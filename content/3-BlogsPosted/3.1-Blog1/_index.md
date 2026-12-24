@@ -71,4 +71,7 @@ https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/private-conte
 * AWS – CloudFront Cache Invalidation<br>
 https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/Invalidation.html
 
+![Images:](/images/3-Blogs/Blog-case1.draw.io.png)
+
+
 Article Link: https://www.facebook.com/groups/awsstudygroupfcj/posts/2381360039295621
