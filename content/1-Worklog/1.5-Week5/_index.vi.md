@@ -5,55 +5,33 @@ weight: 1
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+
 
 
 ### Mục tiêu tuần 5:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Hiểu các khái niệm cơ bản và mục đích sử dụng của Amazon EC2.
+- Làm quen với các loại EC2 Instance và những tùy chọn cấu hình.
+- Hiểu cách sử dụng AMI, Key Pair và Security Groups.
+- Biết cách khởi tạo, kết nối và quản lý EC2 Instance.
 
 ### Các công việc cần triển khai trong tuần này:
 | Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| 2   | - Tìm hiểu các khái niệm cơ bản và mục đích sử dụng của Amazon EC2.<br>- Tìm hiểu cách EC2 cung cấp tài nguyên máy tính ảo trên AWS.                                                                                     | 9/11/2026   | 9/11/2026      |<https://000004.awsfcaj.com>
+| 3   | - Tìm hiểu các loại EC2 Instance và cấu hình tương ứng.<br>- Tìm hiểu các thiết lập quan trọng như AMI, Instance Type và Key Pair.                                   | 10/11/2026   | 10/11/2026      | <https://000004.awsfcaj.com> |
+| 4   | - Tìm hiểu Security Groups và vai trò kiểm soát lưu lượng truy cập vào và ra.<br>- Tìm hiểu cách kết nối đến EC2 Instance thông qua SSH.   | 11/11/2026 |11/11/2026     | <https://000004.awsfcaj.com> |
+| 5   | - Tìm hiểu quy trình khởi tạo và cấu hình EC2 Instance thông qua AWS Console.<br>- Thực hành quản lý Instance cơ bản, bao gồm khởi động, dừng và chấm dứt Instance.          | 12/11/2026   | 12/11/2026      | <https://000004.awsfcaj.com> |
+| 6   | - Ôn tập và tổng hợp kiến thức, công việc đã thực hiện trong tuần.<br>- Cập nhật và hoàn thiện Weekly Worklog.                                                                                  | 13/11/2026   | 13/11/2026      | <https://000004.awsfcaj.com> |
 
 
 ### Kết quả đạt được tuần 5:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
+- Nắm được kiến thức cơ bản về Amazon EC2 và vai trò của dịch vụ trong điện toán đám mây.
+- Làm quen với các loại EC2 Instance và những tùy chọn cấu hình.
+- Hiểu được vai trò của AMI, Key Pair và Security Groups.
+- Thực hành khởi tạo, kết nối và quản lý EC2 Instance thông qua AWS Console.
+### Ảnh chụp màn hình:
+![SCR](/images/1-Worklog/Week-5/week-5.1.png)
+![SCR](/images/1-Worklog/Week-5/week-5.2.png)
 
 
