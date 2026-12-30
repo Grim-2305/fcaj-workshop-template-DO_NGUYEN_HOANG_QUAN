@@ -5,53 +5,32 @@ weight: 1
 chapter: false
 pre: " <b> 1.9. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 9 Objectives:
-
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+- Integrate Amazon Cognito, Amazon S3, and Amazon CloudFront into the existing AWS architecture.
+- Configure Amazon Cognito User Pool for user authentication and complete the user verification process.
+- Deploy the Unity WebGL game build and its required assets to Amazon S3.
+- Configure Amazon CloudFront to distribute the game content through a public URL.
+- Conduct integration testing between the WebGL game and the deployed EC2 dedicated server.
 
 ### Tasks to be carried out this week:
 | Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| 2   | - Review the existing AWS architecture and prepare to integrate Amazon Cognito, Amazon S3, and Amazon CloudFront.<br>- Configure Amazon Cognito User Pool settings for user authentication.                                                                                                 | 7/12/2026  | 7/12/2026       |
+| 3   | - Complete the Cognito user verification process.<br>- Test the registration, login, and account verification functionality to ensure the authentication process works correctly.                                     | 8/12/2026  | 8/12/2026       |  |
+| 4   | - Deploy the Unity WebGL game build to Amazon S3.<br>- Configure the S3 bucket and upload the necessary game files and assets.| 9/12/2026  | 9/12/2026       |  |
+| 5   | - Configure Amazon CloudFront to distribute the WebGL game hosted on Amazon S3.<br>- Integrate CloudFront with the existing AWS architecture and test the game through the CloudFront URL.<br>- Conduct integration testing with the deployed EC2 dedicated server.<br>- Verify the connection between the WebGL game hosted on S3/CloudFront and the EC2 game server.          | 10/12/2026  | 10/12/2026       |  |
+| 6   | - Review and summarize the knowledge and tasks completed throughout the week.<br>- Update and complete the Weekly Worklog.                                                                                  | 11/12/2026 | 11/12/2026      |  |
 
 
 ### Week 9 Achievements:
-
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+- Successfully configured Amazon Cognito User Pool for user registration and authentication.
+- Completed and tested the user verification process.
+- Successfully uploaded and deployed the Unity WebGL game build to Amazon S3.
+- Configured Amazon CloudFront to distribute game content from the S3 bucket.
+- Conducted integration testing with the EC2 dedicated server and verified the connection between the deployed game and server.
+### Screenshots:
+![SCR](/images/1-Worklog/Week-9/week-9.1.png)
+![SCR](/images/1-Worklog/Week-9/week-9.2.png)
+![SCR](/images/1-Worklog/Week-9/week-9.3.png)
+![SCR](/images/1-Worklog/Week-9/week-9.4.png)
