@@ -5,55 +5,31 @@ weight: 1
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
 
 ### Mục tiêu tuần 2:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Hoàn thành năm bài hướng dẫn thực hành về AWS.
+- Có được kinh nghiệm thực tế khi sử dụng các dịch vụ AWS cơ bản khác nhau.
+- Hiểu rõ hơn về một số dịch vụ AWS cơ bản.
+- Phát triển kỹ năng thực hành trong việc cấu hình và quản lý các tài nguyên AWS.
 
 ### Các công việc cần triển khai trong tuần này:
 | Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| 2   | Khởi chạy và chấm dứt một phiên bản bằng AWS EC2<br>- Khởi chạy và cấu hình một phiên bản EC2.<br>- Tìm hiểu các thiết lập của phiên bản và cấu hình bảo mật.<br>- Kết nối với phiên bản EC2 và thực hiện chấm dứt phiên bản sau khi hoàn tất.  | 19/10/2026   | 19/10/2026      | https://000001.awsfcaj.com/4-hướng-dẫn-chi-tiết-5-nhiệm-vụ-kiếm-tiền/
+| 3   | Thiết lập ngân sách chi phí bằng AWS Budgets<br> - Tạo và cấu hình ngân sách chi phí.<br> - Thiết lập các ngưỡng ngân sách và thông báo để theo dõi mức chi tiêu trên AWS.<br> Tạo ứng dụng web bằng AWS Lambda <br> - Tạo và xóa (chấm dứt hoạt động) một hàm Lambda.      | 20/10/2026   | 20/10/2026     |  |
+| 4   | Tạo cơ sở dữ liệu Aurora hoặc RDS<br> - Tạo và xóa một phiên bản (instance) cơ sở dữ liệu.<br> Sử dụng mô hình nền tảng (foundation model) trong Amazon Bedrock <br> - Khám phá các mô hình nền tảng hiện có.| 21/10/2026   | 21/10/2026      |  |
+| 5   | Quản lý quyền truy cập với AWS Identity and Access Management (IAM)<br> - Tìm hiểu về AWS IAM và cách quản lý quyền truy cập.<br> - Hiểu rõ về người dùng (users), nhóm (groups), vai trò (roles) và chính sách (policies).<br> - Thực hành quản lý các quyền hạn và kiểm soát quyền truy cập vào tài nguyên AWS.      | 22/10/2026   | 22/10/2026      | https://000002.awsfcaj.com/1-introduction/ |
+| 6   | - Ôn tập và củng cố các kiến thức đã tiếp thu trong suốt tuần.<br> - Chuẩn bị cho tuần sau và viết Workblog   | 23/10/2026   | 23/10/2026      |  |
 
 
 ### Kết quả đạt được tuần 2:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Đã Hoàn thành thành công năm bài hướng dẫn thực hành (hands-on tutorials) về AWS.
+- Đã Học cách quản lý người dùng (users), vai trò (roles), chính sách (policies) và quyền hạn (permissions) bằng AWS IAM.
+- Đã Ôn tập và củng cố kiến thức thu được từ cả năm bài hướng dẫn.
+- Đã Cải thiện kiến thức thực tế và sự quen thuộc với các dịch vụ khác nhau của AWS.
+### Ảnh chụp màn hình:
+![SCR](/images/1-Worklog/Week-2/week-2.1.png)
+![SCR](/images/1-Worklog/Week-2/week-2.2.png)
+![SCR](/images/1-Worklog/Week-2/week-2.3.png)
