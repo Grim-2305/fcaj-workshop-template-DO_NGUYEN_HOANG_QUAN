@@ -5,53 +5,36 @@ weight: 2
 chapter: false
 pre: " <b> 1.11. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
 
 
 ### Week 11 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+- Review and summarize practical experiences and knowledge gained during the internship to develop content for technical blogs.
+- Explore and select suitable topics for technical blog posts.
+- Draft the Problem Statements, Proposed Solution, End-to-end Workflow, and AWS Service Responsibilities sections of the Project Proposal.
+- Share the drafted proposal sections with the team for feedback and revisions.
+
 
 ### Tasks to be carried out this week:
 | Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| 2   | - Review previous internship activities and experiences to identify suitable topics for blog writing.<br>- Gather practical knowledge, experiences, and lessons learned during the internship that can be shared through technical blogs.                                                                                            | 21/12/2026 | 21/12/2026      |
+| 3   | - Continue exploring and reviewing practical experiences gained throughout the internship to develop blog content.<br>- Research and select relevant topics to organize and develop into technical blog posts.<br> - Post the blog and wait for approval by admin on Facebook Study Group                                     | 22/12/2026 | 22/12/2026      | <https://www.facebook.com/groups/awsstudygroupfcj/posts/2381360039295621> |
+| 4   | - Write the Problem Statements section to identify the main problems addressed by the project.<br>- Develop the Proposed Solution section to describe the solutions and approaches selected for the project.<br>- Share the drafted sections with the team for review, discussion, and revisions.| 23/12/2026 | 23/12/2026      |  |
+| 5   | - Write the End-to-end Workflow section to describe the overall process of the proposed system.<br>- Develop the AWS Service Responsibilities section to explain the roles of each AWS service used in the architecture.<br>- Share the drafted sections with the team for review, discussion, and revisions.                  | 24/12/2026 | 24/12/2026      |  |
+| 6   | - Review and summarize the knowledge and tasks completed throughout the week.<br>- Update and complete the Weekly Worklog.                             | 25/12/2026 | 25/12/2026      |  |
 
 
 ### Week 11 Achievements:
+- Collected and summarized practical experiences and knowledge gained during the internship as a foundation for blog content.
+- Identified and selected relevant topics for developing technical blog posts.
+- Completed the initial drafts of the Problem Statements and Proposed Solution sections.
+- Completed the initial drafts of the End-to-end Workflow and AWS Service Responsibilities sections.
+- Shared the drafted proposal sections with the team for review, discussion, and revisions.
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+### Screenshots:
+![SCR](/images/1-Worklog/Week-11/week-11.1.png)
+![SCR](/images/1-Worklog/Week-11/week-11.2.png)
+![SCR](/images/1-Worklog/Week-11/week-11.3.png)
+![SCR](/images/1-Worklog/Week-11/week-11.4.png)
+![SCR](/images/1-Worklog/Week-11/week-11.5.png)

@@ -5,55 +5,35 @@ weight: 2
 chapter: false
 pre: " <b> 1.11. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 11:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Rà soát và tổng hợp những kinh nghiệm, kiến thức thực tế trong quá trình thực tập để phát triển nội dung cho các bài blog kỹ thuật.
+- Tìm kiếm và lựa chọn những chủ đề phù hợp để xây dựng nội dung blog.
+- Soạn thảo các phần Problem Statements, Proposed Solution, End-to-end Workflow và AWS Service Responsibilities trong Project Proposal.
+- Gửi các phần nội dung đã soạn thảo cho nhóm xem xét, đóng góp ý kiến và chỉnh sửa.
 
 ### Các công việc cần triển khai trong tuần này:
 | Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| 2   | - Rà soát lại các hoạt động và công việc đã thực hiện trong quá trình thực tập để tìm kiếm những chủ đề phù hợp cho việc viết blog.<br>- Tổng hợp kiến thức, kinh nghiệm thực tế và những bài học rút ra trong quá trình thực tập để phát triển nội dung cho các bài blog kỹ thuật.                                                                                    | 21/12/2026   | 21/12/2026      |
+| 3   | - Tiếp tục tìm kiếm và xem lại những kinh nghiệm thực tế đã tích lũy trong quá trình thực tập để xây dựng nội dung blog.<br>- Nghiên cứu và lựa chọn các chủ đề phù hợp để phát triển thành những bài blog kỹ thuật.<br>- Đăng bài blog lên Facebook StudyGroup và đợi duyệt bài                                   | 22/12/2026   | 22/12/2026      | <https://www.facebook.com/groups/awsstudygroupfcj/posts/2381360039295621> |
+| 4   | - Viết phần Problem Statements (Các vấn đề cần giải quyết) nhằm xác định những vấn đề chính mà dự án hướng đến.<br>- Xây dựng phần Proposed Solution (Giải pháp đề xuất) để trình bày các giải pháp và phương án được lựa chọn cho dự án.<br>- Gửi nội dung đã soạn thảo cho nhóm xem xét, thảo luận và chỉnh sửa. | 23/12/2026   | 23/12/2026      |  |
+| 5   | - Viết phần End-to-end Workflow (Quy trình hoạt động tổng thể) để mô tả quy trình vận hành của hệ thống.<br>- Xây dựng phần AWS Service Responsibilities (Vai trò của các dịch vụ AWS) nhằm giải thích chức năng và nhiệm vụ của từng dịch vụ AWS được sử dụng trong kiến trúc.<br>- Gửi nội dung đã soạn thảo cho nhóm xem xét, thảo luận và chỉnh sửa.            | 24/12/2026   | 24/12/2026      |  |
+| 6   | - Ôn tập và tổng kết những kiến thức, công việc đã thực hiện trong tuần.<br>- Cập nhật và hoàn thiện Weekly Worklog.                                                                                 | 25/12/2026   | 25/12/2026      |  |
 
 
 ### Kết quả đạt được tuần 11:
+- Tổng hợp được những kinh nghiệm và kiến thức thực tế trong quá trình thực tập làm cơ sở xây dựng nội dung blog.
+- Tìm kiếm và lựa chọn được các chủ đề phù hợp để phát triển thành những bài blog kỹ thuật.
+- Hoàn thành bản nháp phần Problem Statements và Proposed Solution trong Project Proposal.
+- Hoàn thành bản nháp phần End-to-end Workflow và AWS Service Responsibilities.
+- Chia sẻ các nội dung đã soạn thảo với nhóm để cùng xem xét, thảo luận và chỉnh sửa.
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
+### Ảnh chụp màn hình:
+![SCR](/images/1-Worklog/Week-11/week-11.1.png)
+![SCR](/images/1-Worklog/Week-11/week-11.2.png)
+![SCR](/images/1-Worklog/Week-11/week-11.3.png)
+![SCR](/images/1-Worklog/Week-11/week-11.4.png)
+![SCR](/images/1-Worklog/Week-11/week-11.5.png)
 
