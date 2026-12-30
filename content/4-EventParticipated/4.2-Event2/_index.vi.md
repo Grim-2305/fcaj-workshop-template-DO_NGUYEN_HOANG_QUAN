@@ -67,6 +67,8 @@ Việc tham gia workshop “AI trong Doanh nghiệp” mang lại nhiều giá t
 - Hiểu được sự cần thiết của việc thiết kế kiến trúc tác nhân AI có khả năng mở rộng, bao gồm quản lý bộ nhớ, gỡ lỗi và giám sát để đảm bảo hệ thống hoạt động ổn định trong môi trường thực tế.
 
 #### Một số hình ảnh khi tham gia sự kiện
-![Hình Event](/images/4-Event/event-1.jpg)
+![Hình Event](/images/4-Event/event-2.1.jpg)
+![Hình Event](/images/4-Event/event-2.2.jpg)
+![Hình Event](/images/4-Event/event-2.3.jpg)
 
 > Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về AI đặc biệt là AI dùng trong doanh nghiệp.

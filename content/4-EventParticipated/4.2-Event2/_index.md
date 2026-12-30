@@ -79,7 +79,9 @@ Attending the **“AI in Enterprise”** workshop was extremely valuable, giving
 - Gained insights into the importance of data privacy, access control, and separating sensitive user information from training data.
 - Recognized the need to design scalable Agent architectures, including memory management, debugging, and monitoring, to ensure stable performance in production environments.
 #### Some event photos
-![Event Photo](/images/4-Event/event-2.jpg)
+![Event Photo](/images/4-Event/event-2.1.jpg)
+![Event Photo](/images/4-Event/event-2.2.jpg)
+![Event Photo](/images/4-Event/event-2.3.jpg)
 
 
 > Overall, the event not only provided technical knowledge but also helped me reshape my thinking about AI, specially AI in Enterprise.
