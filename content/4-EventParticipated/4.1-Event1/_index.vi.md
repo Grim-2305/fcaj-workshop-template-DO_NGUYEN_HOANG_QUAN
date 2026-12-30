@@ -23,7 +23,7 @@ pre: " <b> 4.1. </b> "
 ### Diễn giả
 - Nguyễn Gia Hưng – Cựu sinh viên ngành Công nghệ thông tin tại Greenwich Việt Nam, hiện đang giữ chức vụ Head of Solutions Architecture – Vietnam & Cambodia tại AWS.
 
-- Lữ Thiện
+- anh Lữ Thiện
 
 - ...
 

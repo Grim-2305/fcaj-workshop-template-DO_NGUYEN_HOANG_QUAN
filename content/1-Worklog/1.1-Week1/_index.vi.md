@@ -5,55 +5,28 @@ weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 1:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Làm quen với FCAJ và môi trường làm việc.
+- Tìm hiểu các khái niệm cơ bản về điện toán đám mây và những kiến thức nền tảng về AWS.
+- Làm quen với AWS Console và các tính năng chính của giao diện quản lý dịch vụ.
 
 ### Các công việc cần triển khai trong tuần này:
 | Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| 4   | - Làm quen với môi trường làm việc tại FCAJ.<br>- Đọc và tìm hiểu các quy định, nội quy thực tập.<br>- Tìm hiểu về công ty và những yêu cầu đối với thực tập sinh.<br>- Tìm hiểu về AWS và các khái niệm cơ bản của điện toán đám mây.<br>- Khám phá các nhóm dịch vụ chính của AWS.<br>- Hiểu mục đích và vai trò của các dịch vụ điện toán đám mây. | 14/10/2026   | 14/10/2026      | <https://hcm-rules.awsfcaj.com> |
+| 5   | - Tạo tài khoản AWS Free Tier.<br>- Khám phá AWS Console và các tính năng chính.<br>- Tìm hiểu cách điều hướng và truy cập các dịch vụ AWS thông qua giao diện web.| 15/10/2026   | 15/10/2026      |  |
+| 6   | - Ôn tập và củng cố các kiến thức đã tiếp thu trong suốt tuần.<br> - Chuẩn bị cho tuần sau và viết Workblog | 16/10/2026   | 16/10/2026      |  |
 
 
 ### Kết quả đạt được tuần 1:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+- Làm quen với môi trường làm việc tại FCAJ.
+- Nắm được những kiến thức cơ bản về điện toán đám mây và AWS.
+- Hiểu được các nhóm dịch vụ chính của AWS và mục đích sử dụng của từng nhóm.
+- Tạo thành công tài khoản AWS Free Tier.
+- Làm quen với AWS Console và học cách điều hướng, sử dụng giao diện quản lý.
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+#### Ảnh chụp màn hình:
+![SCR](/images/1-Worklog/Week-1/week-1.1.png)
