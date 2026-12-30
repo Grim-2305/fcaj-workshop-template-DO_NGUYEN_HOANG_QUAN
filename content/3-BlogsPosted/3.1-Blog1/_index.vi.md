@@ -1,3 +1,11 @@
+---
+title: "Blog 1"
+date: 2024-01-01
+weight: 1
+chapter: false
+pre: " <b> 3.1. </b> "
+---
+
 # Triển khai Unity WebGL Game lên AWS S3 và CloudFront
 ### 1. Giới thiệu
 Trong quá trình phát triển game, việc đưa sản phẩm lên nền tảng web giúp người chơi có thể trải nghiệm trực tiếp thông qua trình duyệt mà không cần cài đặt ứng dụng. Unity hỗ trợ điều này thông qua nền tảng WebGL. <br>
