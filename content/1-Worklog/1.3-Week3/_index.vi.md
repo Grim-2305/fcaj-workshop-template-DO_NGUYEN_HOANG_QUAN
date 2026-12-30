@@ -5,55 +5,32 @@ weight: 1
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+
 
 
 ### Mục tiêu tuần 3:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Nắm được các khái niệm cơ bản và mục đích sử dụng của Amazon Cognito.
+- Tìm hiểu Cognito User Pools và các chức năng xác thực người dùng.
+- Hiểu quy trình đăng ký, đăng nhập và xác minh tài khoản.
+- Thực hành tạo và cấu hình Cognito User Pool và App Client.
 
 ### Các công việc cần triển khai trong tuần này:
 | Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| 2   | - Tìm hiểu các khái niệm cơ bản và mục đích sử dụng của Amazon Cognito.<br>- Tìm hiểu về Cognito User Pools và vai trò trong việc xác thực người dùng.                                                                  | 26/10/2026    | 26/10/2026       |<https://000081.awsfcaj.com>
+| 3   | - Tìm hiểu cách cấu hình Cognito User Pool và các thiết lập chính.<br.> - Tìm hiểu quy trình đăng ký, đăng nhập và quản lý tài khoản người dùng.                                    | 27/10/2026   | 27/10/2026      | <https://000081.awsfcaj.com> |
+| 4   | - Tìm hiểu quy trình xác minh người dùng và xác nhận tài khoản.<br>- Tìm hiểu cách Cognito xử lý quá trình xác thực và thông tin đăng nhập.| 28/10/2026   | 28/10/2026     | <https://000081.awsfcaj.com> |
+| 5   | - Tạo và cấu hình Amazon Cognito User Pool.<br>- Thiết lập App Client và tìm hiểu quy trình xác thực người dùng.      | 29/10/2026    | 29/10/2026      | <https://000081.awsfcaj.com> |
+| 6   | - Ôn tập và tổng kết kiến thức, công việc đã thực hiện trong tuần.<br>- Cập nhật và hoàn thiện Weekly Worklog.                                                                                       | 30/10/2026   | 30/10/2026      | <https://000081.awsfcaj.com> |
 
 
 ### Kết quả đạt được tuần 3:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Nắm được kiến thức cơ bản về Amazon Cognito và vai trò trong xác thực người dùng.
+- Hiểu cách cấu hình và các chức năng chính của Cognito User Pools.
+- Làm quen với quy trình đăng ký, đăng nhập và xác minh tài khoản.
+- Hoàn thành việc tạo và cấu hình Cognito User Pool và App Client.
+### Ảnh chụp màn hình:
+![SRC](/images/1-Worklog/Week-3/week-3.1.png)
+![SRC](/images/1-Worklog/Week-3/week-3.2.png)
+![SRC](/images/1-Worklog/Week-3/week-3.3.png)
