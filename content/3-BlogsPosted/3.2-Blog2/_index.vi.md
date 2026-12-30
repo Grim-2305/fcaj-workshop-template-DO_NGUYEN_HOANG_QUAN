@@ -1,3 +1,11 @@
+---
+title: "Blog 1"
+date: 2024-01-01
+weight: 1
+chapter: false
+pre: " <b> 3.1. </b> "
+---
+
 # AWS ElastiCache: Liệu có bắt buộc sử dụng khi dùng DynamoDB?
 ### 1. Giới thiệu
 Trong quá trình lên kế hoạch và đề xuất các dịch vụ AWS sẽ sử dụng cho dự án workshop, nhóm mình đã gặp một câu hỏi mà khiến mọi thành viên trong nhóm phải bàn bạc lại. Cụ thể, đó là việc sử dụng AWS ElastiCache kết hợp với DynamoDB để tăng tốc độ đồng bộ hóa dữ liệu. Vì đây là một trò chơi nhiều người đơn giản trên nền tảng web, nên việc tích hợp thêm dịch vụ nãy có thể làm tăng sự phức tạp và thêm chi phí cho dự án. </br>
