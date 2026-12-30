@@ -21,6 +21,9 @@ pre: " <b> 4.2. </b> "
 - Khang
 - Hiếu
 - Bảo
+- Khương
+- Huyền
+- ...
 
 ### Key Highlights
 

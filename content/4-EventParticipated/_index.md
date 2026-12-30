@@ -9,7 +9,7 @@ pre: " <b> 4. </b> "
 During my internship, I participated in two events. Each one was a memorable experience that provided new, interesting, and useful knowledge, along with gifts and wonderful moments.
 
 ### [Event 1](4.1-Event1/)  
-&emsp;**Event Name:** Workshop & Company Visit at AWS office with FPT Greenwich Viet Nam 
+&emsp;**Event Name:** Workshop & Company Visit at AWS office with FPT Greenwich Viet Nam (How Companies Deploy AI, Cloud and Cybersecurity)
 
 &emsp;**Date & Time:** 09:00, October 26, 2025  
 

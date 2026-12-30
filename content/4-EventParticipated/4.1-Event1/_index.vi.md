@@ -6,116 +6,84 @@ chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-# Bài thu hoạch “GenAI-powered App-DB Modernization workshop”
 
-### Mục Đích Của Sự Kiện
 
-- Chia sẻ best practices trong thiết kế ứng dụng hiện đại
-- Giới thiệu phương pháp DDD và event-driven architecture
-- Hướng dẫn lựa chọn compute services phù hợp
-- Giới thiệu công cụ AI hỗ trợ development lifecycle
+# Hội thảo và Tham quan văn phòng AWS cùng FPT Greenwich Việt Nam
+### Mục tiêu sự kiện
+- Tìm hiểu cách các doanh nghiệp ứng dụng AI để tối ưu hóa quy trình làm việc, tự động hóa hoạt động và giải quyết các bài toán thực tế.
 
-### Danh Sách Diễn Giả
+- Khám phá vai trò của điện toán đám mây trong việc xây dựng, triển khai và quản lý các ứng dụng, hệ thống doanh nghiệp.
 
-- **Jignesh Shah** - Director, Open Source Databases
-- **Erica Liu** - Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** - Assc. Specialist SA, Serverless Amazon Web Services
+- Tìm hiểu các giải pháp và phương pháp bảo mật nhằm bảo vệ hệ thống, dữ liệu và thông tin người dùng trước các mối đe dọa an ninh mạng.
 
-### Nội Dung Nổi Bật
+- Hiểu cách kết hợp AI, điện toán đám mây và an ninh mạng để xây dựng các hệ thống công nghệ thông tin an toàn, hiệu quả và có khả năng mở rộng.
 
-#### Đưa ra các ảnh hưởng tiêu cực của kiến trúc ứng dụng cũ
+- Tiếp cận các trường hợp ứng dụng thực tế, kiến trúc hệ thống và kinh nghiệm triển khai công nghệ tại doanh nghiệp.
 
-- Thời gian release sản phẩm lâu → Mất doanh thu/bỏ lỡ cơ hội
-- Hoạt động kém hiệu quả → Mất năng suất, tốn kém chi phí
-- Không tuân thủ các quy định về bảo mật → Mất an ninh, uy tín
+### Diễn giả
+- Nguyễn Gia Hưng – Cựu sinh viên ngành Công nghệ thông tin tại Greenwich Việt Nam, hiện đang giữ chức vụ Head of Solutions Architecture – Vietnam & Cambodia tại AWS.
 
-#### Chuyển đổi sang kiến trúc ứng dụng mới - Microservice Architecture
+- Lữ Thiện
 
-Chuyển đổi thành hệ thống modular – từng chức năng là một **dịch vụ độc lập** giao tiếp với nhau qua **sự kiện** với 3 trụ cột cốt lõi:
+- ...
 
-- **Queue Management**: Xử lý tác vụ bất đồng bộ
-- **Caching Strategy:** Tối ưu performance
-- **Message Handling:** Giao tiếp linh hoạt giữa services
+### Nội dung nổi bật
+- Tìm hiểu hành trình học tập và phát triển sự nghiệp của anh Hưng, từ khi còn là sinh viên đại học đến khi xây dựng sự nghiệp tại AWS.
 
-#### Domain-Driven Design (DDD)
+- Tiếp thu những chia sẻ về yêu cầu của ngành Công nghệ thông tin, các kỹ năng chuyên môn cần thiết và kiến thức cần trang bị để thành công trong lĩnh vực công nghệ.
 
-- **Phương pháp 4 bước**: Xác định domain events → sắp xếp timeline → identify actors → xác định bounded contexts
-- **Case study bookstore**: Minh họa cách áp dụng DDD thực tế
-- **Context mapping**: 7 patterns tích hợp bounded contexts
+- Hiểu được tầm quan trọng của việc liên tục học hỏi, phát triển bản thân và thích nghi với những thay đổi nhanh chóng của ngành công nghệ.
 
-#### Event-Driven Architecture
+- Tìm hiểu về quá trình chuẩn bị nghề nghiệp và kinh nghiệm thực tế cần có để đáp ứng yêu cầu của môi trường làm việc chuyên nghiệp.
 
-- **3 patterns tích hợp**: Publish/Subscribe, Point-to-point, Streaming
-- **Lợi ích**: Loose coupling, scalability, resilience
-- **So sánh sync vs async**: Hiểu rõ trade-offs (sự đánh đổi)
+### Những kiến thức chính rút ra
+#### Phát triển sự nghiệp và yêu cầu của ngành
+- Hiểu rằng để xây dựng sự nghiệp thành công trong lĩnh vực Công nghệ thông tin, kiến thức học thuật là chưa đủ; kinh nghiệm thực tế, khả năng giải quyết vấn đề và thích nghi cũng đóng vai trò quan trọng.
 
-#### Compute Evolution
+- Tiếp thu những chia sẻ về các kỹ năng và phẩm chất chuyên môn mà những doanh nghiệp như AWS mong đợi ở các ứng viên trong ngành công nghệ.
 
-- **Shared Responsibility Model**: Từ EC2 → ECS → Fargate → Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lựa chọn phù hợp
+#### Học hỏi liên tục và phát triển bản thân
+- Nhận thức được rằng công nghệ thay đổi liên tục, do đó việc không ngừng học hỏi và hoàn thiện bản thân là yếu tố cần thiết cho sự phát triển nghề nghiệp lâu dài.
 
-#### Amazon Q Developer
+- Hiểu được tầm quan trọng của việc chủ động tìm hiểu công nghệ mới, tích lũy kinh nghiệm thực hành và cập nhật các xu hướng trong ngành.
 
-- **SDLC automation**: Từ planning đến maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
+#### Tư duy và tác phong chuyên nghiệp
+- Hiểu được giá trị của kỹ năng giao tiếp, làm việc nhóm và tư duy phản biện khi làm việc trong môi trường chuyên nghiệp.
 
-### Những Gì Học Được
+- Nhận ra rằng phát triển sự nghiệp là một hành trình liên tục, đòi hỏi sự kiên trì, chủ động và tinh thần sẵn sàng học hỏi từ những thử thách.
 
-#### Tư Duy Thiết Kế
+### Trải nghiệm tại sự kiện
+Việc tham gia sự kiện “How Companies Deploy AI, Cloud and Cybersecurity” là một trải nghiệm vô cùng bổ ích, giúp tôi hiểu rõ hơn về những yêu cầu của ngành công nghệ cũng như những kiến thức và kỹ năng thực tế cần thiết để xây dựng sự nghiệp trong lĩnh vực Công nghệ thông tin. Những trải nghiệm nổi bật bao gồm:
 
-- **Business-first approach**: Luôn bắt đầu từ business domain, không phải technology
-- **Ubiquitous language**: Importance của common vocabulary giữa business và tech teams
-- **Bounded contexts**: Cách identify và manage complexity trong large systems
+#### Phần hỏi đáp và chia sẻ kiến thức cùng anh Hưng
+- Anh Nguyễn Gia Hưng đã dành thời gian giải đáp các câu hỏi của người tham dự, đồng thời đưa ra những lời giải thích chi tiết và chia sẻ nhiều thông tin bổ ích dựa trên kinh nghiệm học tập và làm việc của bản thân.
 
-#### Kiến Trúc Kỹ Thuật
+- Những lời khuyên thực tế và góc nhìn từ kinh nghiệm làm việc tại doanh nghiệp đã giúp giải đáp nhiều thắc mắc về định hướng nghề nghiệp, yêu cầu của ngành và các kỹ năng cần thiết để thành công trong lĩnh vực Công nghệ thông tin.
 
-- **Event storming technique**: Phương pháp thực tế để mô hình hóa quy trình kinh doanh
-- Sử dụng **Event-driven communication** thay vì synchronous calls
-- **Integration patterns**: Hiểu khi nào dùng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chọn từ VM → containers → serverless
+- Phần hỏi đáp mang đến cơ hội tiếp thu thêm kiến thức, trao đổi ý kiến và học hỏi từ những trải nghiệm thực tế của anh tại AWS.
 
-#### Chiến Lược Hiện Đại Hóa
+#### Học hỏi từ các diễn giả giàu kinh nghiệm
+- Tìm hiểu về hành trình học tập và phát triển sự nghiệp của anh Nguyễn Gia Hưng, từ khi còn là sinh viên ngành Công nghệ thông tin tại Greenwich Việt Nam đến vị trí hiện tại tại AWS.
 
-- **Phased approach**: Không rush, phải có roadmap rõ ràng
-- **7Rs framework**: Nhiều con đường khác nhau tùy thuộc vào đặc điểm của mỗi ứng dụng
-- **ROI measurement**: Cost reduction + business agility
+- Có được cái nhìn rõ hơn về những yêu cầu của ngành Công nghệ thông tin và các kỹ năng cần thiết để theo đuổi sự nghiệp trong lĩnh vực công nghệ.
 
-### Ứng Dụng Vào Công Việc
+- Cảm thấy được truyền cảm hứng từ những trải nghiệm, quá trình phát triển sự nghiệp và lời khuyên của anh về việc không ngừng học hỏi và hoàn thiện bản thân.
 
-- **Áp dụng DDD** cho project hiện tại: Event storming sessions với business team
-- **Refactor microservices**: Sử dụng bounded contexts để identify service boundaries
-- **Implement event-driven patterns**: Thay thế một số sync calls bằng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho một số use cases phù hợp
-- **Try Amazon Q Developer**: Integrate vào development workflow để boost productivity
+#### Giao lưu và thảo luận
+- Có cơ hội giao lưu với những người tham gia khác và trao đổi quan điểm về định hướng nghề nghiệp cũng như ngành công nghệ.
 
-### Trải nghiệm trong event
+- Mở rộng hiểu biết về những con đường phát triển sự nghiệp và các cơ hội nghề nghiệp tiềm năng trong lĩnh vực Công nghệ thông tin.
 
-Tham gia workshop **“GenAI-powered App-DB Modernization”** là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn toàn diện về cách hiện đại hóa ứng dụng và cơ sở dữ liệu bằng các phương pháp và công cụ hiện đại. Một số trải nghiệm nổi bật:
+#### Bài học kinh nghiệm
+- Nhận ra rằng kiến thức chuyên môn thôi là chưa đủ để thành công trong ngành Công nghệ thông tin; kỹ năng thực hành và khả năng giải quyết vấn đề cũng quan trọng không kém.
 
-#### Học hỏi từ các diễn giả có chuyên môn cao
-- Các diễn giả đến từ AWS và các tổ chức công nghệ lớn đã chia sẻ **best practices** trong thiết kế ứng dụng hiện đại.
-- Qua các case study thực tế, tôi hiểu rõ hơn cách áp dụng **Domain-Driven Design (DDD)** và **Event-Driven Architecture** vào các project lớn.
+- Hiểu được rằng khả năng học hỏi liên tục và thích nghi là những yếu tố thiết yếu trong một ngành công nghiệp có tốc độ phát triển công nghệ rất nhanh.
 
-#### Trải nghiệm kỹ thuật thực tế
-- Tham gia các phiên trình bày về **event storming** giúp tôi hình dung cách **mô hình hóa quy trình kinh doanh** thành các domain events.
-- Học cách **phân tách microservices** và xác định **bounded contexts** để quản lý sự phức tạp của hệ thống lớn.
-- Hiểu rõ trade-offs giữa **synchronous và asynchronous communication** cũng như các pattern tích hợp như **pub/sub, point-to-point, streaming**.
+- Nhận thức được tầm quan trọng của việc chủ động phát triển kỹ năng chuyên môn và tích lũy kinh nghiệm thực tế để chuẩn bị cho những cơ hội nghề nghiệp trong tương lai.
 
-#### Ứng dụng công cụ hiện đại
-- Trực tiếp tìm hiểu về **Amazon Q Developer**, công cụ AI hỗ trợ SDLC từ lập kế hoạch đến maintenance.
-- Học cách **tự động hóa code transformation** và pilot serverless với **AWS Lambda**, từ đó nâng cao năng suất phát triển.
+#### Một số hình ảnh tại sự kiện
+![Ảnh Event](/images/4-Event/event-1.jpg)
+#### Bài viết sự kiện trên Facebook
+https://www.facebook.com/share/p/1ZGbvVKKXX/
 
-#### Kết nối và trao đổi
-- Workshop tạo cơ hội trao đổi trực tiếp với các chuyên gia, đồng nghiệp và team business, giúp **nâng cao ngôn ngữ chung (ubiquitous language)** giữa business và tech.
-- Qua các ví dụ thực tế, tôi nhận ra tầm quan trọng của **business-first approach**, luôn bắt đầu từ nhu cầu kinh doanh thay vì chỉ tập trung vào công nghệ.
-
-#### Bài học rút ra
-- Việc áp dụng DDD và event-driven patterns giúp giảm **coupling**, tăng **scalability** và **resilience** cho hệ thống.
-- Chiến lược hiện đại hóa cần **phased approach** và đo lường **ROI**, không nên vội vàng chuyển đổi toàn bộ hệ thống.
-- Các công cụ AI như Amazon Q Developer có thể **boost productivity** nếu được tích hợp vào workflow phát triển hiện tại.
-
-#### Một số hình ảnh khi tham gia sự kiện
-* Thêm các hình ảnh của các bạn tại đây
-> Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
+> Nhìn chung, sự kiện không chỉ mang lại những kiến thức chuyên môn mà còn giúp tôi thay đổi và mở rộng góc nhìn về cách AI, điện toán đám mây và an ninh mạng được ứng dụng và triển khai trong môi trường doanh nghiệp.

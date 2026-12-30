@@ -10,7 +10,7 @@ pre: " <b> 4. </b> "
 Trong quá trình thực tập, em đã tham gia 2 events, với mỗi event là một trải nghiệm đáng nhớ với những kiến thức mới, hay và bổ ích, cùng với đó là nhứng món quà và những khoảnh khắc rất tuyệt vời.
 
 ### [Event 1](4.1-Event1/)
-&emsp;**Tên sự kiện:** Workshop & Company Visit tại AWS office cùng với FPT Greenwich Viet Nam 
+&emsp;**Tên sự kiện:** Workshop & Company Visit tại AWS office cùng với FPT Greenwich Viet Nam (How Companies Deploy AI, Cloud and Cybersecurity)
 
 &emsp;**Thời gian:** 09:00 ngày 26/10/2026
 

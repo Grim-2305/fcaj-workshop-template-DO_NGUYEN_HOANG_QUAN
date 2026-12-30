@@ -6,117 +6,62 @@ chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+# Workshop & Company Visit at AWS office with FPT Greenwich Viet Nam    
 
 ### Event Objectives
-
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+- Understand how companies leverage AI to optimize workflows, automate operations, and solve real-world business challenges.
+- Explore the role of cloud computing in building, deploying, and managing enterprise applications and systems.
+- Learn about cybersecurity solutions and practices to protect systems, data, and user information from potential threats.
+- Understand how AI, Cloud, and Cybersecurity can be integrated to build secure, efficient, and scalable IT systems.
+- Gain insights into real-world use cases, system architectures, and enterprise technology deployment experiences.
 
 ### Speakers
+- Nguyễn Gia Hưng - former Information Technology student at Greenwich Vietnam, currently position as Head of Solutions Architecture – Vietnam & Cambodia at AWS.
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+- Lữ Thiện 
+
+- ...
 
 ### Key Highlights
-
-#### Identifying the drawbacks of legacy application architecture
-
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
-
-#### Transitioning to modern application architecture – Microservices
-
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
-
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
-
-#### Domain-Driven Design (DDD)
-
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
-
-#### Event-Driven Architecture
-
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
-
-#### Compute Evolution
-
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
-
-#### Amazon Q Developer
-
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
-
+- Explore Mr. Hưng's academic and professional journey, including his experiences from university to building a career at AWS.
+- Gain insights into the IT industry's expectations, essential professional skills, and the knowledge required to succeed in the technology field.
+- Understand the importance of continuous learning, self-development, and adapting to the rapid changes in the technology industry.
+- Learn about the career preparation and practical experience needed to meet real-world industry demands.
 ### Key Takeaways
 
-#### Design Mindset
-
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
-
-#### Technical Architecture
-
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
-
-#### Modernization Strategy
-
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
-
-### Applying to Work
-
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+#### Career Development and Industry Expectations
+- Understood that building a successful career in IT requires more than academic knowledge; practical experience, problem-solving abilities, and adaptability are equally important.
+- Gained insights into the skills and professional qualities that companies like AWS expect from candidates in the technology industry.
+#### Continuous Learning and Self-Development
+- Recognized that technology evolves rapidly, making continuous learning and self-improvement essential for long-term career growth.
+- Learned the importance of actively exploring new technologies, gaining hands-on experience, and keeping up with industry trends.
+#### Professional Mindset
+- Understood the value of communication, teamwork, and critical thinking when working in a professional environment.
+- Realized that career development is a continuous journey that requires persistence, initiative, and a willingness to learn from challenges.
 
 ### Event Experience
 
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+Attending the **“How Companies Deploy AI, Cloud and Cybersecurity”** event was a valuable experience, providing insights into the technology industry's expectations and the practical knowledge required to build a successful IT career. Key experiences included:
 
+#### Mr. Hưng Q&A Knowledge Sharing.
+- Mr. Nguyễn Gia Hưng took the time to answer participants' questions, providing detailed explanations and valuable insights based on his academic and professional experience.
+- His practical advice and real-world perspectives helped clarify questions about career development, industry expectations, and the skills needed to succeed in the IT field.
+- The Q&A session provided an opportunity to gain additional knowledge, exchange ideas, and learn from his experiences at AWS.
 #### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
-
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
-
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
-
+- Learned about Mr. Nguyễn Gia Hưng's academic and professional journey, from his time as an Information Technology student at Greenwich Vietnam to his current position at AWS.
+- Gained a better understanding of the IT industry's expectations and the essential skills needed to pursue a career in technology.
+- Felt motivated by his experiences, career development, and advice on continuous learning and self-improvement.
 #### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
-
+- Had the opportunity to interact with other participants and exchange perspectives on career development and the technology industry.
+- Expanded my understanding of potential career paths and opportunities within the IT sector.
 #### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
-
+- Recognized that technical knowledge alone is not enough to succeed in the IT industry; practical skills and problem-solving abilities are equally important.
+- Learned that continuous learning and adaptability are essential in an industry where technologies evolve rapidly.
+- Understood the importance of proactively developing professional skills and gaining hands-on experience to prepare for future career opportunities.
 #### Some event photos
-*Add your event photos here*  
+![Event pic](/images/4-Event/event-1.jpg)
 
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+### Event Blog on FaceBook
+https://www.facebook.com/share/p/1ZGbvVKKXX/
+
+> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about AI, Cloud and CyberSecurity thats deployed in enterprise and companies.

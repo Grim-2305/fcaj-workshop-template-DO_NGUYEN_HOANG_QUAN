@@ -16,9 +16,12 @@ pre: " <b> 4.2. </b> "
 - Học cách xây dựng và cấu hình AgentCore.
 - Giới thiệu các công cụ AI hỗ trợ trong quy trình phát triển phần mềm.
 ### Diễn giả
-- Khang
-- Hiếu
-- Bảo
+- chị Khang
+- anh Hiếu
+- anh Bảo
+- anh Khương
+- chị Huyền
+- ...
 ### Nội dung nổi bật
 - Tìm hiểu cách các doanh nghiệp lớn ứng dụng AWS AgentCore để giải quyết các vấn đề trong kinh doanh và nâng cao hiệu quả vận hành.
 - Tìm hiểu quy trình thiết lập và cấu hình một tác nhân AI.
