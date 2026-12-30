@@ -5,55 +5,33 @@ weight: 1
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+
 
 
 ### Mục tiêu tuần 7:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Hiểu các khái niệm và tính năng lưu trữ cơ bản của Amazon S3.
+- Học cách tạo và cấu hình S3 Bucket.
+- Nắm được kiến thức cơ bản về Unity WebGL và quy trình Build WebGL.
+- Triển khai game Unity WebGL lên Amazon S3.
 
 ### Các công việc cần triển khai trong tuần này:
 | Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
+| 2   | - Tìm hiểu về Amazon S3, các tính năng chính và mục đích sử dụng trong lưu trữ dữ liệu trên nền tảng đám mây.<br>- Tìm hiểu các khái niệm cơ bản như S3 Bucket, Object và cách thức lưu trữ dữ liệu.                                                                                    | 23/11/2026   | 23/11/2026      |<https://000057.awsfcaj.com>
+| 3   | - Học cách tạo và cấu hình S3 Bucket.<br>- Tìm hiểu về quyền truy cập của Bucket và các thiết lập Block Public Access.                                    | 24/11/2026   | 24/11/2026      | <https://000057.awsfcaj.com> |
+| 4   | - Tìm hiểu kiến thức cơ bản về Unity WebGL và cách triển khai game Unity trên trình duyệt web.<br>- Tìm hiểu quy trình Build WebGL và các tệp được tạo ra sau khi build.| 25/11/2026   | 25/11/2026      | <https://unity.com/glossary/webgl> |
+| 5   | - Build game Unity sang nền tảng WebGL.<br>- Tải các tệp WebGL lên S3 Bucket đã cấu hình.<br>- Kiểm tra hoạt động của game sau khi triển khai thông qua S3 Website Endpoint.        | 26/11/2026    | 26/11/2026       |  |
+| 6   | - Ôn tập và tổng kết kiến thức, công việc đã thực hiện trong tuần.<br>- Cập nhật và hoàn thiện Weekly Worklog.                                                                                 | 27/11/2026   | 27/11/2026      |  |
 
 
 ### Kết quả đạt được tuần 7:
-
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
+- Nắm được kiến thức cơ bản về Amazon S3 và các tính năng lưu trữ.
+- Biết cách tạo, cấu hình S3 Bucket và thiết lập quyền truy cập cơ bản.
+- Hiểu quy trình Build WebGL và các yêu cầu cần thiết để chạy game trên trình duyệt.
+- Hoàn thành việc tải game Unity WebGL lên Amazon S3 và kiểm tra hoạt động sau khi triển khai.
+### Ảnh chụp màn hình:
+![SCR](/images/1-Worklog/Week-7/week-7.1.png)
+![SCR](/images/1-Worklog/Week-7/week-7.2.png)
+![SCR](/images/1-Worklog/Week-7/week-7.3.png)
 
