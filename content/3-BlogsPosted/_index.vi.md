@@ -12,7 +12,7 @@ Bài blog này chia sẻ quá trình triển khai một tựa game Unity WebGL l
 ###  [Blog 2 - AWS ElastiCache: Liệu có bắt buộc sử dụng khi dùng DynamoDB không?](3.2-Blog2/)
 Trong quá trình phát triển dự án cho buổi hội thảo, vấn đề kết hợp ElastiCache với DynamoDB đã khơi gợi các cuộc thảo luận giữa các thành viên trong nhóm. Vì vậy, bài viết này sẽ giới thiệu về cả hai dịch vụ, các tính năng chính cũng như những khác biệt cơ bản giữa chúng. Từ đó, bạn có thể đưa ra quyết định liệu có nên triển khai ElastiCache cùng với DynamoDB hay lựa chọn các cơ sở dữ liệu khác.
 
-#### [Blog 3 - CloudFront làm cổng vào cho game server](3.3-blog1/)
+### [Blog 3 - CloudFront làm cổng vào cho game server](3.3-Blog3/)
 
 Bài viết giải thích cách người chơi kết nối tới nhiều game server qua Amazon CloudFront: cách này bảo vệ được gì, chưa bảo vệ được gì, và làm sao chặn kết nối thẳng vào server.
 

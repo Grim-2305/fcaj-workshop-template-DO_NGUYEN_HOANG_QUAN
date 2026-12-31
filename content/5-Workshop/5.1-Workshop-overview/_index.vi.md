@@ -1,19 +1,40 @@
 ---
-title : "Giới thiệu"
-date : 2024-01-01 
-weight : 1
-chapter : false
-pre : " <b> 5.1. </b> "
+title: "Tổng quan workshop"
+date: 2026-12-30
+weight: 1
+chapter: false
+pre: " <b> 5.1. </b> "
 ---
 
-#### Giới thiệu về VPC Endpoint
+### Nhóm xây dựng gì
 
-+ Điểm cuối VPC (endpoint) là thiết bị ảo. Chúng là các thành phần VPC có thể mở rộng theo chiều ngang, dự phòng và có tính sẵn sàng cao. Chúng cho phép giao tiếp giữa tài nguyên điện toán của bạn và dịch vụ AWS mà không gây ra rủi ro về tính sẵn sàng.
-+ Tài nguyên điện toán đang chạy trong VPC có thể truy cập Amazon S3 bằng cách sử dụng điểm cuối Gateway. Interface Endpoint  PrivateLink có thể được sử dụng bởi tài nguyên chạy trong VPC hoặc tại TTDL.
+Một nhóm nhỏ muốn vận hành game nhiều người chơi theo thời gian thực mà không phải mua server hay trông server bằng tay. Hệ thống trong workshop này làm ba việc:
 
-#### Tổng quan về workshop
-Trong workshop này, bạn sẽ sử dụng hai VPC.
-+ **"VPC Cloud"** dành cho các tài nguyên cloud như Gateway endpoint và EC2 instance để kiểm tra.
-+ **"VPC On-Prem"** mô phỏng môi trường truyền thống như nhà máy hoặc trung tâm dữ liệu của công ty. Một EC2 Instance chạy phần mềm StrongSwan VPN đã được triển khai trong "VPC On-prem" và được cấu hình tự động để thiết lập đường hầm VPN Site-to-Site với AWS Transit Gateway. VPN này mô phỏng kết nối từ một vị trí tại TTDL (on-prem) với AWS cloud. Để giảm thiểu chi phí, chỉ một phiên bản VPN được cung cấp để hỗ trợ workshop này. Khi lập kế hoạch kết nối VPN cho production workloads của bạn, AWS khuyên bạn nên sử dụng nhiều thiết bị VPN để có tính sẵn sàng cao.
+- **Ghép trận:** ghép hai người chơi và đưa họ vào một game server đang trống.
+- **Tự co giãn:** thêm máy khi nhiều người chơi, bớt máy khi vắng người.
+- **Xử lý lỗi:** tìm server đã chết, ngừng đưa người chơi vào đó và thay máy mới.
 
-![overview](/images/5-Workshop/5.1-Workshop-overview/diagram1.png)
+### Bạn sẽ học được gì
+
+- Dùng transaction của DynamoDB để một slot không bao giờ nhận hai trận.
+- Bảo vệ HTTP API bằng Cognito JWT authorizer.
+- Dùng CloudFront Function để đưa kết nối WebSocket tới đúng máy EC2 và đúng port.
+- Chuẩn bị sẵn máy EC2 trong warm pool, để server mới sẵn sàng sau khoảng 17-22 giây.
+- Co giãn Auto Scaling group bằng một hàm Lambda chạy mỗi phút.
+
+### Dịch vụ AWS
+
+| Phần | Dịch vụ |
+| --- | --- |
+| Web và kết nối game | Amazon CloudFront, CloudFront Functions, Amazon S3 |
+| Đăng nhập và API | Amazon Cognito, Amazon API Gateway (HTTP API) |
+| Ghép trận và dữ liệu | AWS Lambda, Amazon DynamoDB |
+| Game server | Amazon EC2, EC2 Auto Scaling, Amazon VPC |
+| Co giãn và giám sát | Amazon EventBridge Scheduler, Amazon CloudWatch |
+| Bảo mật và vận hành | AWS IAM, AWS Systems Manager, AWS Budgets |
+
+### Một số từ dùng trong bài
+
+- **Slot:** một process game server chạy trên một port. Một slot chạy một trận. Mỗi máy EC2 có 3 slot.
+- **Heartbeat:** tin nhắn nhỏ mà mỗi slot gửi 10 giây một lần để báo rằng nó vẫn đang chạy.
+- **Fleet Monitor:** hàm Lambda của nhóm, dùng để kiểm tra các slot và đặt số máy.
