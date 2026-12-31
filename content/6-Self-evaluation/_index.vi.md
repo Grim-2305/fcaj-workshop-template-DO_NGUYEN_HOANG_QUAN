@@ -34,4 +34,4 @@ Về tác phong, tôi luôn cố gắng hoàn thành tốt nhiệm vụ, tuân t
 
 - Cải thiện khả năng chủ động xác định công việc, đưa ra sáng kiến và tìm kiếm giải pháp mà không cần chờ hướng dẫn.
 - Cải thiện tính nhất quán trong việc tuân thủ lịch trình, quản lý thời gian và duy trì thói quen làm việc có kế hoạch.
-Cải thiện kỹ năng giao tiếp, đặc biệt là khả năng trình bày ý tưởng kỹ thuật và trao đổi các vấn đề với thành viên trong nhóm.
+- Cải thiện kỹ năng giao tiếp, đặc biệt là khả năng trình bày ý tưởng kỹ thuật và trao đổi các vấn đề với thành viên trong nhóm.
