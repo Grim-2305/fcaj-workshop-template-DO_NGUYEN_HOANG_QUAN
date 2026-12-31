@@ -6,42 +6,21 @@ chapter: false
 pre: " <b> 7. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
-
-> Here, you can freely share your personal opinions about your experience participating in the First Cloud AI Journey program. This will help the FCAJ team improve any shortcomings based on the following aspects:
 
 ### Overall Evaluation
 
-**1. Working Environment**  
-The working environment is very friendly and open. FCAJ members are always willing to help whenever I encounter difficulties, even outside working hours. The workspace is tidy and comfortable, helping me focus better. However, I think it would be nice to have more social gatherings or team bonding activities to strengthen relationships.
 
-**2. Support from Mentor / Team Admin**  
-The mentor provides very detailed guidance, explains clearly when I don’t understand, and always encourages me to ask questions. The admin team supports administrative tasks, provides necessary documents, and creates favorable conditions for me to work effectively. I especially appreciate that the mentor allows me to try and solve problems myself instead of just giving the answer.
+During my internship at FCAJ, I had the opportunity to work in a friendly and professional environment, receiving valuable support from my mentor, the admin team, and other members. The assigned tasks helped me strengthen my academic knowledge, explore new technologies such as AWS and Unity, and develop practical, communication, and teamwork skills. The positive company culture and learning opportunities made this a valuable experience. Overall, this internship helped me grow both professionally and personally.
 
-**3. Relevance of Work to Academic Major**  
-The tasks I was assigned align well with the knowledge I learned at university, while also introducing me to new areas I had never encountered before. This allowed me to both strengthen my foundational knowledge and gain practical skills.
-
-**4. Learning & Skill Development Opportunities**  
-During the internship, I learned many new skills such as using project management tools, teamwork skills, and professional communication in a corporate environment. The mentor also shared valuable real-world experiences that helped me better plan my career path.
-
-**5. Company Culture & Team Spirit**  
-The company culture is very positive: everyone respects each other, works seriously but still keeps things enjoyable. When there are urgent projects, everyone works together and supports one another regardless of their position. This made me feel like a real part of the team, even as an intern.
-
-**6. Internship Policies / Benefits**  
-The company provides an internship allowance and offers flexible working hours when needed. In addition, having the opportunity to join internal training sessions is a big plus.
-
----
 
 ### Additional Questions
-- What did you find **most satisfying** during your internship?  
-- What do you think the company **should improve** for future interns?  
-- If recommending to a friend, would you **suggest they intern here**? Why or why not?  
 
+- The most satisfying part was having the opportunity to work on a real project and apply what I had learned in practice. I also enjoyed receiving guidance from my mentor, learning new technologies, and seeing my work gradually become part of a functional project.
+- I think the company could organize more team-building activities and provide additional opportunities for interns to participate in real projects and collaborate with different team members. This would help interns improve their teamwork and communication skills while gaining more practical experience.
+- I would definitely recommend FCAJ to my friends. The company provides a friendly working environment, supportive mentors, and valuable learning opportunities. It is a good place for students to gain practical experience, develop professional skills, and better understand how a real working environment operates.
 ---
 
 ### Suggestions & Expectations
-- Do you have any suggestions to improve the internship experience?  
-- Would you like to continue this program in the future?  
-- Any other comments (free sharing):
+- I suggest admins team should give more information about what interns should do in the first week cause i have been lost in that week, litterally do not know what to do.   
+- Maybe, I would be happy to continue this program in the future. The internship has provided me with valuable knowledge and experience, and I believe there are still many opportunities for me to learn and improve. 
+- I sincerely appreciate FCAJ for giving me the opportunity to participate in this internship program. I would like to thank my mentor, the admin team, and all members for their guidance, support, and encouragement throughout the internship. This experience has helped me grow both professionally and personally, and I will carry these valuable lessons with me in the future.

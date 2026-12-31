@@ -5,40 +5,18 @@ weight: 7
 chapter: false
 pre: " <b> 7. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
 
->Tại đây bạn có thể tự do đóng góp ý kiến cá nhân về những trải nghiệm khi tham gia chương trình First Cloud AI Journey, giúp team FCAJ cải thiện những vấn đề còn thiếu sót dựa trên các hạng mục sau:
 
 ### Đánh giá chung
 
-**1. Môi trường làm việc**  
-Môi trường làm việc rất thân thiện và cởi mở. Các thành viên trong FCAJ luôn sẵn sàng hỗ trợ khi mình gặp khó khăn, kể cả ngoài giờ làm việc. Không gian làm việc gọn gàng, thoải mái, giúp mình tập trung tốt hơn. Tuy nhiên, mình nghĩ có thể bổ sung thêm một số buổi giao lưu hoặc team bonding để mọi người hiểu nhau hơn.
-
-**2. Sự hỗ trợ của mentor / team admin**  
-Mentor hướng dẫn rất chi tiết, giải thích rõ ràng khi mình chưa hiểu và luôn khuyến khích mình đặt câu hỏi. Team admin hỗ trợ các thủ tục, tài liệu và tạo điều kiện để mình làm việc thuận lợi. Mình đánh giá cao việc mentor cho phép mình thử và tự xử lý vấn đề thay vì chỉ đưa đáp án.
-
-**3. Sự phù hợp giữa công việc và chuyên ngành học**  
-Công việc mình được giao phù hợp với kiến thức mình đã học ở trường, đồng thời mở rộng thêm những mảng mới mà mình chưa từng được tiếp cận. Nhờ vậy, mình vừa củng cố kiến thức nền tảng, vừa học thêm kỹ năng thực tế.
-
-**4. Cơ hội học hỏi & phát triển kỹ năng**  
-Trong quá trình thực tập, mình học được nhiều kỹ năng mới như sử dụng công cụ quản lý dự án, kỹ năng làm việc nhóm, và cả cách giao tiếp chuyên nghiệp trong môi trường công ty. Mentor cũng chia sẻ nhiều kinh nghiệm thực tế giúp mình định hướng tốt hơn cho sự nghiệp.
-
-**5. Văn hóa & tinh thần đồng đội**  
-Văn hóa công ty rất tích cực: mọi người tôn trọng lẫn nhau, làm việc nghiêm túc nhưng vẫn vui vẻ. Khi có dự án gấp, mọi người cùng nhau cố gắng, hỗ trợ không phân biệt vị trí. Điều này giúp mình cảm thấy mình là một phần của tập thể, dù chỉ là thực tập sinh.
-
-**6. Chính sách / phúc lợi cho thực tập sinh**  
-Công ty có hỗ trợ phụ cấp thực tập và tạo điều kiện về thời gian linh hoạt khi cần thiết. Ngoài ra, việc được tham gia các buổi đào tạo nội bộ là một điểm cộng lớn.
+Trong suốt quá trình thực tập tại FCAJ, tôi đã có cơ hội làm việc trong một môi trường thân thiện, chuyên nghiệp và nhận được sự hỗ trợ nhiệt tình từ Mentor, đội ngũ Admin và các thành viên. Những công việc được giao giúp tôi củng cố kiến thức chuyên ngành, tiếp cận công nghệ mới như AWS và Unity, đồng thời phát triển kỹ năng thực hành, giao tiếp và làm việc nhóm. Văn hóa công ty tích cực cùng các cơ hội học hỏi đã mang lại cho tôi trải nghiệm thực tập rất đáng giá. Nhìn chung, đây là khoảng thời gian bổ ích, giúp tôi trưởng thành hơn cả về chuyên môn lẫn kỹ năng cá nhân.
 
 
 ### Một số câu hỏi khác
-- Điều bạn **hài lòng nhất** trong thời gian thực tập?  
-- Điều bạn nghĩ công ty **cần cải thiện** cho các thực tập sinh sau?  
-- Nếu giới thiệu cho bạn bè, bạn có **khuyên họ thực tập ở đây không**? Vì sao?  
-
-
+- Điều khiến tôi hài lòng nhất là có cơ hội tham gia vào một dự án thực tế và áp dụng những kiến thức đã học vào công việc. Tôi cũng rất thích việc được Mentor hướng dẫn, tiếp cận với những công nghệ mới và chứng kiến sản phẩm dần được hoàn thiện qua từng giai đoạn.
+- Tôi nghĩ công ty có thể tổ chức thêm các hoạt động gắn kết, buổi hội thảo kỹ thuật và tạo thêm cơ hội để thực tập sinh tham gia vào các dự án thực tế cũng như hợp tác với nhiều thành viên khác nhau. Điều này sẽ giúp thực tập sinh cải thiện kỹ năng làm việc nhóm, giao tiếp và tích lũy thêm kinh nghiệm thực tế.
+- Tôi chắc chắn sẽ giới thiệu FCAJ cho bạn bè của mình. Công ty có môi trường làm việc thân thiện, Mentor luôn hỗ trợ tận tình và mang đến nhiều cơ hội học hỏi. Đây là một môi trường tốt để sinh viên tích lũy kinh nghiệm thực tế, phát triển kỹ năng chuyên môn và hiểu rõ hơn về môi trường làm việc chuyên nghiệp.
 ### Đề xuất & mong muốn
-- Bạn có đề xuất gì để cải thiện trải nghiệm trong kỳ thực tập?  
-- Bạn có muốn tiếp tục chương trình này trong tương lai?
-- Góp ý khác (tự do chia sẻ):
+- Tôi mong các anh chị admin có thể đưa ra hoặc là chia sẽ cho những bạn interns vào những tuần đầu sẽ làm gì, vì tôi đã hơi mất định hướng và không biết làm gì vào tuần đầu.
+- Có thể, tôi cũng rất mong muốn tiếp tục chương trình này trong tương lai. Kỳ thực tập đã mang lại cho tôi nhiều kiến thức và kinh nghiệm quý báu, đồng thời tôi tin rằng chương trình vẫn còn nhiều cơ hội để các thực tập sinh tiếp theo học hỏi và phát triển.
+- Tôi chân thành cảm ơn FCAJ đã trao cho tôi cơ hội tham gia chương trình thực tập này. Tôi xin gửi lời cảm ơn đến Mentor, đội ngũ Admin và tất cả các thành viên đã luôn hướng dẫn, hỗ trợ và động viên tôi trong suốt thời gian thực tập. Trải nghiệm này đã giúp tôi phát triển cả về chuyên môn lẫn bản thân, và tôi sẽ mang theo những bài học quý giá này trong chặng đường phía trước.
