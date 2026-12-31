@@ -12,4 +12,8 @@ This blog shares my experience deploying a Unity WebGL game to AWS using Amazon 
 ###  [Blog 2 - AWS ElastiCache: Is it mandatory when using DynamoDB?](3.2-Blog2/)
 While developing the workshop project, a question of combining ElastiCache with DynamoDB has prompted discussion among team members. Thus, this blog will introduce what both services are, their main features, and the main differences between the two. From there, you can choose whether to implement ElastiCache with DynamoDB specifically or other databases generally.
 
-###  [Blog 3 - ...](3.3-Blog3/)
+#### [Blog 3 - CloudFront as the entry point for game servers](3.3-blog1/)
+
+The article explains how players connect to many game servers through Amazon CloudFront. It shows what this protects, what it does not protect, and how to stop direct connections to the servers.
+
+[Read the post on Facebook](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2385702188861406/) (you may need to join the group first)
